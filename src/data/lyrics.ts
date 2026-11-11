@@ -112,6 +112,7 @@ export const lyricPieces: Piece[] = [
       "and when push comes to shove\nyou'll always have your way",
       "what's a little crowding\nwhat's a little pain\nmalignant and precocious\nsepsis and control",
       "issue your ultimatums\nand throw your weight around\nbut be careful of the sounds you form\nas they spill from your mouth",
+      "i've made a habit of bleeding\nhold some gauze to the doubt\nhold still, this won't hurt much\ni'm pulling you out",
     ],
   },
   {
