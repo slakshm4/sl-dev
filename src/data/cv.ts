@@ -63,7 +63,7 @@ export const jobs: Job[] = [
     bullets: [
       "i fixed accessibility problems in course materials used by 2,000+ learners across 14 health programs, and made them clearer and more consistent.",
       "i co-wrote the interprofessional education facilitator guide (3rd ed.) and helped with orientation materials.",
-      "i designed a simplified, icon-based version of the CIHC competency framework and was the French language editor for its référentiel.",
+      "i designed a simplified, icon-based version of the CIHC competency framework and contributed to its French version (the référentiel).",
       "i designed interprofessional workshops on collaborative decision-making, health informatics, ethics, professionalism, and substance use.",
     ],
   },
@@ -97,7 +97,7 @@ export const education = {
   when: "sep 2022–may 2026 · graduated",
   /** reflections written for coursework (e-portfolio posts) */
   posts: ["dh-chx-prescription-rights", "dh-epinephrine-prescription-rights", "my-first-ever-digital-scan", "ipe-2023-2024-reflection", "y2-patchwork-summary"],
-  coursework: ["oral epidemiology", "health policy and advocacy", "preventive and community health", "professionalism", "statistics"],
+  coursework: ["oral epidemiology", "health policy and advocacy", "preventive and community health", "professionalism", "social entrepreneurship"],
   awards: [
     {
       title: "Marilyn Dionne Teed Memorial Award",
@@ -152,7 +152,6 @@ export const publications: { group: string; items: string[]; posts?: string[] }[
     group: "interprofessional education resources",
     items: [
       "Collaborative Health Education Enrichment Working Group (includes Lakshman S). interprofessional education (ipe) facilitator guide. 3rd ed. Vancouver (BC): University of British Columbia Health; 2025.",
-      "Lakshman S, editor. session zero— competency assessment of interprofessional teams. Vancouver (BC): UBC Health, University of British Columbia; forthcoming.",
     ],
   },
   {

@@ -177,7 +177,7 @@ export const projects: Project[] = [
     written: true,
     story: [
       "at UBC Health i audited accessibility and revised curriculum materials for clarity, usability, and consistency across 2,000+ learners in 14 health programs.",
-      "i co-authored the interprofessional education facilitator guide (3rd ed.), contributed to orientation materials aligned with institutional standards, designed a simplified, icon-based version of the CIHC competency framework, and served as French language editor for its référentiel des compétences, strengthening the national bilingual standard.",
+      "i co-authored the interprofessional education facilitator guide (3rd ed.), contributed to orientation materials aligned with institutional standards, designed a simplified, icon-based version of the CIHC competency framework, and contributed to its French version, the référentiel des compétences, supporting the national bilingual standard.",
     ],
     links: [
       { label: "ipe facilitator guide (3rd ed.)", href: "https://health.ubc.ca/media/file/ipe-facilitator-guide-third-editionpdf" },
