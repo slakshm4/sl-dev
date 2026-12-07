@@ -7,7 +7,7 @@
 export const cvHref = "/shradha-lakshman-cv.pdf";
 
 export const profile =
-  "i'm a licensed dental hygienist (UBC, 2026) who also teaches and builds. i've worked on health-science curriculum, run oral-health workshops in the community, mentored students, and made an hiv education game. i like turning clinical evidence into things people actually want to use, and i'm teaching myself to code with ai tools so i can prototype them.";
+  "i'm a licensed dental hygienist (UBC, 2026) who also teaches and builds. i've worked on health-science curriculum, run oral-health workshops in the community, mentored students, and made an hiv education game. i like turning clinical evidence into things people actually want to use.";
 
 export const strengths = [
   "teaching: co-taught motivational interviewing at UBC",
@@ -49,10 +49,9 @@ export const jobs: Job[] = [
     posts: ["sel-hiv-oralhealth"],
     bullets: [
       "i'm building a gamified hiv education platform for ages 15–24 that teaches sexual health and oral health together.",
-      "it has raised more than $2,000 in seed funding and awards.",
+      "it has raised more than $2,000 from the LetsStopAIDS bursary and the Marilyn Dionne Teed Memorial Award, plus my own income and savings.",
       "i led a rapid scoping review of digital hiv interventions, and used it to shape the content and design.",
       "i turn academic research into plain language for young people, and try to keep it free of stigma.",
-      "i'm learning to code with ai tools so i can prototype small websites and interactive tools.",
     ],
   },
   {
@@ -64,6 +63,8 @@ export const jobs: Job[] = [
     bullets: [
       "i fixed accessibility problems in course materials used by 2,000+ learners across 14 health programs, and made them clearer and more consistent.",
       "i co-wrote the interprofessional education facilitator guide (3rd ed.) and helped with orientation materials.",
+      "i designed a simplified, icon-based version of the CIHC competency framework and was the French language editor for its référentiel.",
+      "i designed interprofessional workshops on collaborative decision-making, health informatics, ethics, professionalism, and substance use.",
     ],
   },
   {
@@ -104,27 +105,49 @@ export const education = {
     },
     {
       title: "eureka: questscapes— project funding",
-      body: "secured over $2,000 in combined seed funding and project support to develop the platform.",
+      body: "more than $2,000 combined from the LetsStopAIDS bursary ($800) and the Marilyn Dionne Teed Memorial Award, plus my own income and savings, to develop the platform.",
+    },
+    {
+      title: "LetsStopAIDS bursary, $800",
+      body: "went toward eureka: questscapes, which also placed second at the LetsStopAIDS pitch competition (2024).",
+    },
+    {
+      title: "featured in Impressions magazine, UBC Faculty of Dentistry",
+      body: "the 2026 edition ran a feature on eureka: questscapes, titled a new game plan for hiv/aids education (november 2026).",
+      href: "https://www.dentistry.ubc.ca/a-new-game-plan-for-hiv-aids-education/",
     },
   ],
 };
 
 export const leadership = [
-  { role: "academic dental careers fellowship program fellow", org: "American Dental Education Association (ADEA)", posts: ["adea-adcfp", "mi-evidence-informed-dh-cc"], body: "co-facilitated motivational interviewing instruction and interprofessional orientation." },
+  { role: "academic dental careers fellowship program fellow", org: "American Dental Education Association (ADEA) · UBC Faculty of Dentistry · 2025–2026", posts: ["adea-adcfp", "mi-evidence-informed-dh-cc"], body: "delivered three teaching sessions (one lecture each to first- and second-year dental students, plus a guest lecture for senior dental hygiene students), and evaluated the motivational interviewing session with pre/post questionnaires (43 matched pairs)." },
   { role: "dental hygiene representative", org: "2025 healthcare travelling roadshow · Northern BC", href: "/projects/roadshow", posts: ["decolonizing-success"], body: "represented dental hygiene and shared career pathways and oral-health education with youth across Northern BC." },
-  { role: "inaugural dental hygiene representative", org: "Student Professionalism & Ethics Association in Dentistry, UBC", posts: ["ubc-spea-inaugural-dh-rep", "carrying-confidentiality-forward"], body: "contributed to equity-driven, ethics-informed student leadership." },
+  { role: "inaugural dental hygiene representative", org: "Student Professionalism & Ethics Association in Dentistry, UBC · dec 2023–apr 2026", posts: ["ubc-spea-inaugural-dh-rep", "carrying-confidentiality-forward"], body: "contributed to equity-driven, ethics-informed student leadership." },
   { role: "peer mentor", org: "UBC Faculty of Dentistry", body: "mentored 53 junior students, mostly on how to study." },
-  { role: "booth representative", org: "Canadian Society for Disability and Oral Health · Pacific Dental Conference", body: "talked with conference attendees about making care work for patients with disabilities." },
+  { role: "booth representative", org: "Canadian Society for Disability and Oral Health · Pacific Dental Conference · 5–7 march 2026", body: "talked with conference attendees about making care work for patients with disabilities." },
+  { role: "conference volunteer", org: "UBC Health · Bridging Research and Action Conference · may 2025", body: "provided administrative and organizational support as a volunteer." },
+  { role: "student volunteer dental hygienist", org: "Pacific Oral Health Centre · Surrey-Newton Rotary Club · 28 september 2025", body: "did intra- and extra-oral exams at a targeted oral cancer screening event, and counselled South Asian community members on betel leaf and quid use and its link to oropharyngeal and other cancers." },
 ];
 
 export const talks = [
-  { title: "Canadian Oral Health Summit", href: "/projects/adea-fellowship", posts: ["adea-adcfp"], role: "poster and oral presenter", body: "presented work evaluating fellowship activities and learner outcomes." },
-  { title: "Pacific Dental Conference", role: "booth representative, Canadian Society for Disability and Oral Health", body: "talked with conference attendees about making care work for patients with disabilities." },
+  { title: "Canadian Oral Health Summit", href: "/projects/adea-fellowship", posts: ["adea-adcfp"], role: "poster and oral presenter", body: "presented work evaluating fellowship activities and learner outcomes (20 june 2026, Saskatoon)." },
+  { title: "gamification and digital hiv health education for youth", role: "research presenter (hybrid)", body: "presented my rapid scoping review to students and faculty from several health disciplines and universities, in person and on Zoom (31 march 2026)." },
+  { title: "DHYG 410 guest lecture", role: "guest lecturer, senior dental hygiene course", body: "a 20-minute talk with discussion on how to run a scoping review, drawing on my gamified hiv education guided study." },
+  { title: "Pacific Dental Conference", role: "booth representative, Canadian Society for Disability and Oral Health (5–7 march 2026)", body: "talked with conference attendees about making care work for patients with disabilities." },
+  { title: "Cunning Linguist", role: "workshop facilitator (8 june 2025)", body: "a workshop on the international phonetic alphabet: what it can do, where it falls short, and how to use it in new ways. volunteers from the audience made sounds they'd never made before, and i showed how i use it in lyric analysis before performing a song in another language." },
   { title: "mentorship panels", role: "panelist, year 2 and year 3 panels", body: "senior student mentorship panels at the UBC Faculty of Dentistry." },
 ];
 
 /** formal citations, in the site's voice: lowercase titles and roles; names and acronyms keep their capitals */
 export const publications: { group: string; items: string[]; posts?: string[] }[] = [
+  {
+    group: "manuscripts and presentations",
+    items: [
+      "Lakshman S. retrospective evaluation of a dental teaching fellowship program [poster and oral presentation]. Canadian Oral Health Summit; 2026 Jun 20; Saskatoon, SK.",
+      "Lakshman S. gamification and digital hiv health education for youth [research presentation, hybrid: in person and on Zoom]. 2026 Mar 31.",
+      "Lakshman S. rapid scoping review of digital hiv education interventions for youth [manuscript in preparation].",
+    ],
+  },
   {
     group: "interprofessional education resources",
     items: [
@@ -169,4 +192,5 @@ export const publications: { group: string; items: string[]; posts?: string[] }[
 export const skills = {
   tools: ["Microsoft Office", "Google Workspace", "Figma", "RStudio", "ai-assisted / agentic coding tools (self-directed, small-project prototyping)"],
   certifications: ["Basic Life Support (BLS) for health care professionals (CPR)"],
+  memberships: ["Canadian Dental Hygienists Association (CDHA)", "BC Dental Hygienists' Association (BCDHA)", "American Dental Education Association (ADEA)"],
 };

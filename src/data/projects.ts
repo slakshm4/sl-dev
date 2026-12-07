@@ -1,5 +1,5 @@
 // ─────────────────────────────────────────────────────────────
-//  projects.ts  ·  the eight polaroids on the home page + each project's own page
+//  projects.ts  ·  the polaroids on the home page + each project's own page
 //  edit titles / years / places here (names of places keep their capitals: "Vancouver, BC"). add `image: "/images/xyz.webp"` to swap a
 //  paper scrap for a real photo or screenshot (put the file in /public/images).
 // ─────────────────────────────────────────────────────────────
@@ -80,6 +80,23 @@ export const projects: Project[] = [
       "it grew out of a rapid scoping review of digital hiv interventions, which shaped both the content and the product design. i'm currently finalizing the manuscript for that review, which found that no online gamified hiv education platform touches on oral health at all— a glaring and significant gap, and the one eureka: questscapes sets out to fill. i turn the research into plain language for young people, and try to keep it free of stigma.",
       "the project has secured more than $2,000 in seed funding and awards, including an $800 bursary from LetsStopAIDS.",
     ],
+  },
+  {
+    slug: "impressions-feature",
+    title: "a new game plan for hiv/aids education",
+    note: "eureka: questscapes got written up in this year's Impressions magazine from UBC Dentistry (theme: dentistry outside the box).",
+    year: "november 2026",
+    place: "UBC Dentistry",
+    paper: "newsprint",
+    sticker: "sparkle",
+    role: "featured in Impressions magazine",
+    written: true,
+    story: [
+      "eureka: questscapes is in this year's issue of _Impressions_, the UBC Faculty of Dentistry's magazine. the 2026 edition is themed dentistry outside the box, and the article, _a new game plan for hiv/aids education_, is about the game: a bilingual, web-based hiv education game for ages 15–24 where combat is trivia and a wrong answer gets a short explanation before you try again.",
+      "the concept started out as a bilingual game idea that won second place and seed funding at a LetsStopAIDS pitch competition. in my fourth-year social entrepreneurship leadership course, three classmates and i built it out into eureka: questscapes.",
+      "what comes next is feedback from youth focus groups and a working prototype, with the long-term goal of getting the game to young people across Canada. the rest of the project's story is [here](/projects/eureka-questscapes).",
+    ],
+    links: [{ label: "read the article (UBC Dentistry)", href: "https://www.dentistry.ubc.ca/a-new-game-plan-for-hiv-aids-education/" }],
   },
   {
     slug: "little-town",

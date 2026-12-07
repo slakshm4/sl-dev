@@ -13,7 +13,7 @@ pushing to `main` deploys the site through `.github/workflows/deploy.yml` (githu
 | page shell, fonts, theme + motion script | `src/layouts/Layout.astro` |
 | nav, tooth, footer, bongo cat | `src/components/` |
 | home page (hero, typewriter, polaroids) | `src/pages/index.astro` |
-| the eight polaroid projects + their own pages (write-ups, pictures, links) | `src/data/projects.ts` → `src/pages/projects/[slug].astro` |
+| the polaroid projects + their own pages (write-ups, pictures, links) | `src/data/projects.ts` → `src/pages/projects/[slug].astro` |
 | north star map content (nodes + links), also feeds the outline list | `src/data/northstar.ts` |
 | cv content shown on /experience | `src/data/cv.ts` |
 | notebook tabs (words · case studies · ephemera · trials) | `src/data/notebook.ts` |
