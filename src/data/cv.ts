@@ -150,7 +150,7 @@ export const talks = [
   { title: "gamification and digital hiv health education for youth", role: "research presenter (hybrid)", body: "presented my rapid scoping review in a session i hosted myself at UBC Health in Vancouver, to students and faculty from several health disciplines and universities, in person and on Zoom (31 march 2026)." },
   { title: "DHYG 410 guest lecture", role: "guest lecturer, senior dental hygiene course", body: "a 20-minute talk with discussion on how to run a scoping review, drawing on my gamified hiv education guided study." },
   { title: "Pacific Dental Conference", role: "booth representative, Canadian Society for Disability and Oral Health (5–7 march 2026)", body: "talked with conference attendees about making care work for patients with disabilities." },
-  { title: "Cunning Linguist", role: "workshop facilitator (8 june 2025)", body: "a workshop on the international phonetic alphabet: what it can do, where it falls short, and how to use it in new ways. volunteers from the audience made sounds they'd never made before, and i showed how i use it in lyric analysis before performing a song in another language." },
+  { title: "How to Be A Cunning Linguist", role: "workshop facilitator (8 june 2025)", body: "a workshop on the international phonetic alphabet: what it can do, where it falls short, and how to use it in new ways. volunteers from the audience made sounds they'd never made before, and i showed how i use it in lyric analysis before performing a song in another language." },
   { title: "mentorship panels", role: "panelist, year 2 and year 3 panels", body: "senior student mentorship panels at the UBC Faculty of Dentistry." },
 ];
 
