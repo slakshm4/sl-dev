@@ -5,7 +5,7 @@ import SectionTitle from "../components/SectionTitle.astro";
 import Sticker from "../components/Sticker.astro";
 import PostLinks from "../components/PostLinks.astro";
 import { eportfolioHome } from "../data/eportfolio";
-import { cvHref, profile, strengths, jobs, education, leadership, talks, publications, skills } from "../data/cv";
+import { cvHref, profile, strengths, researchInterests, jobs, education, leadership, talks, publications, skills } from "../data/cv";
 
 const sections = [
   { id: "profile", title: "profile", note: "who's asking", sticker: "eye", kind: "dots" },
@@ -55,6 +55,8 @@ const sections = [
                 <p class="cv-profile">{profile}</p>
                 <h3 class="cv-h">strengths</h3>
                 <ul class="bullets cv-two">{strengths.map((x) => <li>{x}</li>)}</ul>
+                <h3 class="cv-h">research interests</h3>
+                <p class="chips">{researchInterests.map((c, i) => <span class={`chip chip--${["peri", "butter", "sage", "blush"][i % 4]}`}>{c}</span>)}</p>
               </>
             )}
 
@@ -67,6 +69,10 @@ const sections = [
                     <p class="job-org">{education.school}</p>
                     <h4 class="cv-h">selected coursework</h4>
                     <p class="chips">{education.coursework.map((c, i) => <span class={`chip chip--${["peri", "butter", "sage", "blush"][i % 4]}`}>{c}</span>)}</p>
+                    <h4 class="cv-h">licensure</h4>
+                    <p>{education.licensure}</p>
+                    <h4 class="cv-h">directed studies + research training</h4>
+                    <ul class="bullets">{education.research.map((r) => <li>{r}</li>)}</ul>
                     <h4 class="cv-h">reflections from coursework</h4>
                     <PostLinks keys={education.posts} class="posts--cv" />
                     <h4 class="cv-h">awards + funding</h4>

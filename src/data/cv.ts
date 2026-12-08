@@ -16,6 +16,15 @@ export const strengths = [
   "building: eureka: questscapes, contextomy, sitarify",
 ];
 
+export const researchInterests = [
+  "health professions education",
+  "participatory, learner-centred design",
+  "interprofessional education",
+  "hiv and oral health education",
+  "accessible, bilingual learning design",
+  "digital and game-based learning",
+];
+
 export type Job = { role: string; org: string; when: string; status?: "current" | "completed"; bullets: string[]; /** the role links to its polaroid project page */ href?: string; /** underline the role in lilac (no link) */ underline?: boolean; /** e-portfolio posts that go with this role (keys from eportfolio.ts) */ posts?: string[] };
 
 export const jobs: Job[] = [
@@ -99,6 +108,12 @@ export const education = {
   /** reflections written for coursework (e-portfolio posts) */
   posts: ["dh-chx-prescription-rights", "dh-epinephrine-prescription-rights", "my-first-ever-digital-scan", "ipe-2023-2024-reflection", "y2-patchwork-summary"],
   coursework: ["oral epidemiology", "health policy and advocacy", "preventive and community health", "professionalism", "social entrepreneurship"],
+  licensure: "licensed dental hygienist, BC College of Oral Health Professionals (2026–present).",
+  /** directed studies and research training (shown under education) */
+  research: [
+    "directed studies, final year (2025–26): a rapid scoping review of digital hiv education interventions for youth, supervised by Carrie Krekoski.",
+    "research ethics training, completed 2025.",
+  ],
   awards: [
     {
       title: "Marilyn Dionne Teed Memorial Award",
