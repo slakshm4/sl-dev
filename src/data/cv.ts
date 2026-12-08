@@ -42,15 +42,16 @@ export const jobs: Job[] = [
     ],
   },
   {
-    role: "founder, eureka: questscapes— youth digital health education project",
+    role: "founder, eureka: questscapes— youth hiv and oral health education game",
     org: "independent project",
-    when: "may 2024–present",
+    when: "concept 2024–present",
     status: "current",
     posts: ["sel-hiv-oralhealth"],
     bullets: [
-      "i'm building a gamified hiv education platform for ages 15–24 that teaches sexual health and oral health together.",
+      "i'm designing a bilingual (English/French), top-down web game for ages 15–24 that teaches sexual health and oral health together. combat is trivia, and wrong answers get a short explanation.",
+      "i write the learning content in English and French, and i'm designing to WCAG 2.2 AA accessibility standards, with accessibility and usability testing planned.",
       "it has raised more than $2,000 from the LetsStopAIDS bursary and the Marilyn Dionne Teed Memorial Award, plus my own income and savings.",
-      "i led a rapid scoping review of digital hiv interventions, and used it to shape the content and design.",
+      "i led a rapid scoping review of digital hiv education interventions for youth (2025–26), which is the evidence base for the content and design.",
       "i turn academic research into plain language for young people, and try to keep it free of stigma.",
     ],
   },
@@ -120,7 +121,7 @@ export const education = {
 };
 
 export const leadership = [
-  { role: "academic dental careers fellowship program fellow", org: "American Dental Education Association (ADEA) · UBC Faculty of Dentistry · 2025–2026", posts: ["adea-adcfp", "mi-evidence-informed-dh-cc"], body: "delivered three teaching sessions (one lecture each to first- and second-year dental students, plus a guest lecture for senior dental hygiene students), and evaluated the motivational interviewing session with pre/post questionnaires (43 matched pairs)." },
+  { role: "academic dental careers fellowship program fellow", org: "American Dental Education Association (ADEA) · UBC Faculty of Dentistry · 2025–2026", posts: ["adea-adcfp", "mi-evidence-informed-dh-cc"], body: "delivered three teaching sessions (one lecture each to first- and second-year dental students, plus a guest lecture for senior dental hygiene students), and evaluated the motivational interviewing session with pre/post questionnaires (43 matched pairs; self-reported, descriptive data)." },
   { role: "dental hygiene representative", org: "2025 healthcare travelling roadshow · Northern BC", href: "/projects/roadshow", posts: ["decolonizing-success"], body: "represented dental hygiene and shared career pathways and oral-health education with youth across Northern BC." },
   { role: "inaugural dental hygiene representative", org: "Student Professionalism & Ethics Association in Dentistry, UBC · dec 2023–apr 2026", posts: ["ubc-spea-inaugural-dh-rep", "carrying-confidentiality-forward"], body: "contributed to equity-driven, ethics-informed student leadership." },
   { role: "peer mentor", org: "UBC Faculty of Dentistry", body: "mentored 53 junior students, mostly on how to study." },
@@ -131,7 +132,7 @@ export const leadership = [
 
 export const talks = [
   { title: "Canadian Oral Health Summit", href: "/projects/adea-fellowship", posts: ["adea-adcfp"], role: "poster and oral presenter", body: "presented work evaluating fellowship activities and learner outcomes (20 june 2026, Saskatoon)." },
-  { title: "gamification and digital hiv health education for youth", role: "research presenter (hybrid)", body: "presented my rapid scoping review to students and faculty from several health disciplines and universities, in person and on Zoom (31 march 2026)." },
+  { title: "gamification and digital hiv health education for youth", role: "research presenter (hybrid)", body: "presented my rapid scoping review in a session i hosted myself at UBC Health in Vancouver, to students and faculty from several health disciplines and universities, in person and on Zoom (31 march 2026)." },
   { title: "DHYG 410 guest lecture", role: "guest lecturer, senior dental hygiene course", body: "a 20-minute talk with discussion on how to run a scoping review, drawing on my gamified hiv education guided study." },
   { title: "Pacific Dental Conference", role: "booth representative, Canadian Society for Disability and Oral Health (5–7 march 2026)", body: "talked with conference attendees about making care work for patients with disabilities." },
   { title: "Cunning Linguist", role: "workshop facilitator (8 june 2025)", body: "a workshop on the international phonetic alphabet: what it can do, where it falls short, and how to use it in new ways. volunteers from the audience made sounds they'd never made before, and i showed how i use it in lyric analysis before performing a song in another language." },
@@ -144,8 +145,8 @@ export const publications: { group: string; items: string[]; posts?: string[] }[
     group: "manuscripts and presentations",
     items: [
       "Lakshman S. retrospective evaluation of a dental teaching fellowship program [poster and oral presentation]. Canadian Oral Health Summit; 2026 Jun 20; Saskatoon, SK.",
-      "Lakshman S. gamification and digital hiv health education for youth [research presentation, hybrid: in person and on Zoom]. 2026 Mar 31.",
-      "Lakshman S. rapid scoping review of digital hiv education interventions for youth [manuscript in preparation].",
+      "Lakshman S. gamification and digital hiv health education for youth [research presentation, hybrid: in person and on Zoom]. self-hosted session; conference room, UBC Health building, Vancouver, BC; 2026 Mar 31. audience of students and faculty from several health disciplines and universities.",
+      "Lakshman S, Krekoski C. rapid scoping review of digital hiv education interventions for youth [manuscript in preparation]. reported according to PRISMA-ScR.",
     ],
   },
   {
