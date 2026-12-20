@@ -1,6 +1,6 @@
 // ─────────────────────────────────────────────────────────────
 //  cv.ts  ·  everything on /experience.   source of truth: the cv pdf
-//  (Shradha_Lakshman_CV_HPE_2026_final.pdf, kept at /public/shradha-lakshman-cv.pdf)
+//  (SL_Master_CV_Dec2026_Updated, kept at /public/shradha-lakshman-cv.pdf)
 //  swap the pdf file whenever you have the 1-page version; the link stays the same.
 // ─────────────────────────────────────────────────────────────
 
